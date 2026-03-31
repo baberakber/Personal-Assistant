@@ -92,7 +92,7 @@ export default function PersonalDashboardPage() {
 
   if (errorMessage && !loading) {
     return (
-      <div className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-6 text-center">
+      <div className="card p-6 text-center">
         <p className="text-[var(--muted)] mb-2">
           {errorStatus === 401
             ? "Please log in again to view your dashboard."

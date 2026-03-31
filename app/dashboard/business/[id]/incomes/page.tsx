@@ -154,7 +154,7 @@ export default function BusinessIncomesPage() {
       {showForm && (
         <form
           onSubmit={handleSubmit}
-          className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+          className="card p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
         >
           <h3 className="text-lg font-medium text-slate-700 dark:text-slate-300 sm:col-span-2 lg:col-span-4">
             {editingId ? "Edit income" : "Add income"}
@@ -217,7 +217,7 @@ export default function BusinessIncomesPage() {
           </div>
         </form>
       )}
-      <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 overflow-hidden">
+      <div className="card overflow-hidden">
         <table className="w-full text-left">
           <thead>
             <tr className="border-b border-slate-200 dark:border-slate-700">

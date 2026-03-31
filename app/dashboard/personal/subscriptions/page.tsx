@@ -101,7 +101,7 @@ export default function SubscriptionsPage() {
       </div>
 
       {showForm && (
-        <form onSubmit={handleAdd} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <form onSubmit={handleAdd} className="card p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Name</label>
             <input value={desc} onChange={(e) => setDesc(e.target.value)} required placeholder="e.g. Netflix"
@@ -140,7 +140,7 @@ export default function SubscriptionsPage() {
         </form>
       )}
 
-      <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 overflow-hidden">
+      <div className="card overflow-hidden">
         <table className="w-full text-left">
           <thead>
             <tr className="border-b border-slate-200 dark:border-slate-700">

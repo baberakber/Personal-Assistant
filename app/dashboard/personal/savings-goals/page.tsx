@@ -98,7 +98,7 @@ export default function SavingsGoalsPage() {
       </div>
 
       {showForm && (
-        <form onSubmit={handleAdd} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 grid gap-3 sm:grid-cols-2">
+        <form onSubmit={handleAdd} className="card p-4 grid gap-3 sm:grid-cols-2">
           <div>
             <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Title</label>
             <input value={title} onChange={(e) => setTitle(e.target.value)} required placeholder="e.g. New laptop"
@@ -132,7 +132,7 @@ export default function SavingsGoalsPage() {
         {goals.map((g) => {
           const pct = Math.min(100, Math.round((g.currentAmount / g.targetAmount) * 100));
           return (
-            <div key={g.id} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 shadow-sm">
+            <div key={g.id} className="card p-4">
               <div className="flex justify-between items-start mb-1">
                 <h3 className="font-semibold text-slate-900 dark:text-white">{g.title}</h3>
                 <button onClick={() => handleDelete(g.id)} className="text-xs text-red-600 dark:text-red-400 hover:underline">Delete</button>

@@ -94,7 +94,7 @@ export default function PersonalBudgetsPage() {
       {showForm && (
         <form
           onSubmit={handleSubmit}
-          className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+          className="card p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
         >
           <div>
             <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">
@@ -145,7 +145,7 @@ export default function PersonalBudgetsPage() {
           </div>
         </form>
       )}
-      <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 overflow-hidden">
+      <div className="card overflow-hidden">
         <table className="w-full text-left">
           <thead>
             <tr className="border-b border-slate-200 dark:border-slate-700">

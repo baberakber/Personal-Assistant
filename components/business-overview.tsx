@@ -93,10 +93,15 @@ export default function BusinessOverview({
     <div className="space-y-6">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((c) => (
-          <div key={c.title} className="card card-hover p-5">
-            <p className="text-sm text-[var(--muted)]">{c.title}</p>
+          <div key={c.title} className="card card-hover group relative overflow-hidden p-5">
+            <div
+              aria-hidden
+              className="absolute -left-20 -top-20 h-40 w-40 rounded-full bg-[var(--primary)] opacity-10 blur-2xl transition-opacity duration-300 group-hover:opacity-20"
+            />
+            <div aria-hidden className="absolute inset-x-0 top-0 h-1 bg-[var(--primary)] opacity-30" />
+            <p className="relative text-sm text-[var(--muted)]">{c.title}</p>
             <p
-              className={`text-xl font-semibold mt-1 ${
+              className={`relative mt-1 text-xl font-semibold ${
                 (c.title.includes("P&L") && c.value < 0) || ("negative" in c && c.negative && c.value < 0)
                   ? "text-[var(--danger)]"
                   : "text-[var(--foreground)]"
